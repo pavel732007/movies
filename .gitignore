@@ -1,0 +1,55 @@
+# Зависимости
+node_modules/
+.pnp
+.pnp.js
+
+# Сборка
+dist/
+dist-ssr/
+build/
+out/
+*.local
+
+# Переменные окружения (секреты)
+.env
+.env.*
+!.env.example
+
+# Логи
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Кэш и временные файлы
+.cache/
+.vite/
+.parcel-cache/
+.eslintcache
+*.tsbuildinfo
+coverage/
+.nyc_output/
+tmp/
+temp/
+
+# Редакторы и IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# База данных (если используешь SQLite локально)
+*.sqlite
+*.sqlite3
+*.db
